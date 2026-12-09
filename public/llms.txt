@@ -1,0 +1,54 @@
+# Genrate Code
+
+> Genrate Code is an AI-powered custom software development company based in Torrance, California. We help founders and growing businesses go from idea to a working, scalable product: MVP development, AI automation, internal tools, and custom software engineering, delivered on fixed-price, fixed-timeline engagements.
+
+Genrate Code does not build generic template websites. Every project starts with a scoping session, is delivered by the in-house team (no outsourced labor), and includes a post-launch support period. Engagements are either project-based (fixed scope, price and date) or monthly retainers for ongoing development.
+
+## Key facts
+
+- Company: Genrate Code (also written GenrateCode)
+- Type: Custom software development and AI automation company
+- Location: 444 Alaska Ave, Torrance, CA 90503, USA. Works with clients worldwide, with remote delivery
+- Map: https://www.google.com/maps/search/?api=1&query=444%20Alaska%20Ave%2C%20Torrance%2C%20CA%2090503
+- Team: 50+ engineers and designers, all in-house
+- Track record: 20+ projects delivered across 3 countries
+- Typical MVP timeline: 4-8 weeks
+- Pricing: fixed-price quote after a scoping session; reply within 24 hours
+- Engagement models: project-based, or monthly retainer
+- Website: https://genratecode.com
+- LinkedIn: https://linkedin.com/company/genratecode
+
+## Services
+
+- [All Services](https://genratecode.com/services): MVP development, AI automation, custom web apps, internal tools, and API integrations.
+- [AI Automation & Workflow Optimization](https://genratecode.com/services/ai-automation): Replacing manual business processes with AI-driven systems. Typical result: 30-50% reduction in manual operational hours within 60 days.
+- [SaaS MVP Development](https://genratecode.com/services/saas-mvp): Taking a validated idea to a working, investor-ready product in 4-8 weeks, including auth, payments, and core features.
+- [Internal Tools & Business Dashboards](https://genratecode.com/services/internal-tools): Custom dashboards, data management tools, and role-based access systems replacing spreadsheets and disconnected software.
+
+## Technology
+
+- Frontend and design: TypeScript, JavaScript, React, Next.js, Tailwind CSS, Figma
+- Backend and APIs: Node.js, Express.js, NestJS, Python, REST APIs, JWT, OAuth
+- AI engineering: OpenAI GPT-4, LangChain, LangGraph, agentic AI, RAG, embeddings, semantic search, multimodal AI
+- Databases: PostgreSQL, MongoDB, Qdrant, Supabase, Redis
+- Cloud, DevOps and payments: Docker, Git, GitHub, CI/CD, AWS, Vercel, VPS deployment, Stripe Connect
+
+## Selected work
+
+- [Case Studies](https://genratecode.com/case-studies): Challenge, solution and outcome for each project below.
+- FitCore (https://fitcore.umerhassan.site): AI fitness and gym platform with AI diet and workout plans, memberships, trainer hiring and gym announcements.
+- MythPets (https://mythpets.com): Adopt Me pet e-commerce store with live stock, cart and checkout, and in-game delivery by a trader.
+- Sendio: Email marketing SaaS with a campaign builder, contact lists, analytics, A/B testing and Stripe billing; sending 10,000+ emails per month at launch.
+- GTM Outbound: AI outbound lead-generation engine replacing 3 manual SDRs, with GPT-4 emails and HubSpot CRM sync.
+- Also: Kito Health, Defeat Diabetes, Outcomes, Biohacking Bestie, Wxllspace.
+
+## Company
+
+- [About](https://genratecode.com/about): Who Genrate Code is, what we do, how we work, the team, engagement models and FAQ.
+- [Contact](https://genratecode.com/contact): Free 30-minute strategy call, fixed-price quotes, 24-hour reply time.
+
+## Contact
+
+- Email: hello@genratecode.com
+- Phone: +1 (786) 655-9396
+- Address: 444 Alaska Ave, Torrance, CA 90503, USA
